@@ -1,7 +1,7 @@
 {
   "name": "duplo-extension-form-wizard-remote",
   "version": "0.1.0",
-  "description": "Form Wizard extension — multi-step create wizard (Angular Module-Federation remote).",
+  "description": "Form Wizard extension \u2014 multi-step create wizard (Angular Module-Federation remote).",
   "scripts": {
     "build": "ng build --configuration production"
   },
@@ -13,7 +13,8 @@
     },
     "esbuild": "0.28.1",
     "dompurify": "3.4.13",
-    "@hono/node-server": "^2.0.5"
+    "@hono/node-server": "^2.0.5",
+    "tar": ">=8.0.2"
   },
   "dependencies": {
     "@angular-architects/native-federation": "^22.0.6",
