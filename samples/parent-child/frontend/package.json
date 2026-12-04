@@ -1,7 +1,7 @@
 {
   "name": "duplo-extension-parentchild-remote",
   "version": "0.1.0",
-  "description": "Parent/Child extension sample — Angular Module-Federation remote (parent list/view + child add/view).",
+  "description": "Parent/Child extension sample \u2014 Angular Module-Federation remote (parent list/view + child add/view).",
   "scripts": {
     "build": "ng build --configuration production"
   },
@@ -13,7 +13,8 @@
     },
     "esbuild": "0.28.1",
     "dompurify": "3.4.13",
-    "@hono/node-server": "^2.0.5"
+    "@hono/node-server": "^2.0.5",
+    "tar": ">=8.0.2"
   },
   "dependencies": {
     "@angular-architects/native-federation": "^22.0.6",
